@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 (Giữ chân tuần 4 — W4 Retention) hiện ở mức 20% ở Đợt 3 sau chiến dịch quảng cáo lớn (giảm từ 37% ở Đợt 1 và 34% ở Đợt 2), đang màu ĐỎ (dưới ngưỡng 21%).
+- Luật chạy đầu tiên: Luật 1 (L2 ⏹) là luật tiến gần kích hoạt đầu tiên vì W4 Retention Đợt 3 đã rơi xuống 20% < 21% (chưa chạy ngay hôm nay do mới 1 đợt vi phạm, sẽ lập tức dừng quảng cáo nếu Đợt 4 tiếp tục < 21%).
+- Tôi sẽ KHÔNG: Tôi sẽ KHÔNG đổ thêm ngân sách quảng cáo hoặc tung mã giảm giá kéo thêm lượt cài mới khi đường giữ chân tuần 4 của tệp quảng cáo vừa rơi xuống 20% và chưa giữ được thói quen họp hằng tuần.
